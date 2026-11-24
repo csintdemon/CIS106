@@ -1,0 +1,10 @@
+Yilmaz 85.0
+Demir 90.0
+Kaya 78.0
+Celik 92.0
+Sahin 65.0
+Aydin 88.0
+Yildiz 70.0
+Koc 95.0
+Acar 81.0
+Kurt 76.0

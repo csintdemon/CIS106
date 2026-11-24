@@ -1,0 +1,10 @@
+Yilmaz .300
+Demir .285
+Kaya .310
+Celik .275
+Sahin .295
+Aydin .320
+Yildiz .260
+Koc .290
+Acar .305
+Kurt .270
