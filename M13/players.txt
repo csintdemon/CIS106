@@ -1,0 +1,10 @@
+Yilmaz 0.267
+Demir 0.300
+Kaya 0.275
+Celik 0.310
+Sahin 0.245
+Aydin 0.295
+Yildiz 0.260
+Koc 0.320
+Acar 0.285
+Kurt 0.270
